@@ -447,10 +447,3 @@ python examples/hello_world.py
 python examples/simple_mlp.py
 ```
 
----
-
-**使用说明**:
-- 复制此清单到项目中
-- 随着实现进度勾选复选框
-- 定期回顾确保不遗漏关键功能
-- 使用 Git 跟踪清单变化
